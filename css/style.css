@@ -1,0 +1,35 @@
+:root {
+    --green: #087b5c;
+    --text: #172b26;
+    --grey: #60736c;
+    --border: #dce7e1;
+    --white: #ffffff;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, sans-serif;
+    color: var(--text);
+}
+
+header, main, footer {
+    max-width: 1120px;
+    margin: auto;
+    display: flex;
+}
+
+header .logo, header .Help {
+    align-items: stretch;
+    justify-content: space-between;
+}
+
+.logo-mark {
+    background-color: var(--green);
+    color: var(--white);
+    border-radius: 50%;
+}
+
+.steps {
+    display: grid;
+    border-bottom: 4px;
+}
