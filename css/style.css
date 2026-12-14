@@ -53,7 +53,7 @@ main, .steps {
     border-bottom: 4px solid var(--border);
 }
 
-.steps .current {
+.steps .current, .steps .done {
     border-color: var(--green);
 }
 
@@ -152,3 +152,69 @@ footer {
     font-size: 14px;
 }
 
+.selected-journey {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.ticket-layout {
+    display: grid;
+    grid-template-columns: 288px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.timeline {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.stops {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.stop {
+    display: flex;
+    gap: 12px;
+}
+
+.stop span {
+    width: 48px;
+}
+
+.ticket-list {
+    display: grid;
+    list-style: none;
+    padding: 0;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+}
+
+.ticket {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.ticket.selected {
+    border: 2px solid var(--green);
+}
+
+dd {
+    margin-left: 0;
+}
+
+.page-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 32px;
+}
