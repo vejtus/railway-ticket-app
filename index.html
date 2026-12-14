@@ -8,69 +8,69 @@
     </head>
     <body>
        <header>
-            <a href="index.html"><span>R</span><span>Rail Finland</span></a>
-            <a href="#">Help</a>
+            <a href="index.html" class="logo"><span class="logo-mark">R</span><span>Rail Finland</span></a>
+            <a href="#" class="help">Help</a>
             <ol class="steps">
-                <li class="current"><span>1</span><span>Search</span></li>
-                <li><span>2</span><span>Ticket</span></li>
-                <li><span>3</span><span>Summary</span></li>
+                <li class="current"><span class="step-number">1</span><span>Search</span></li>
+                <li><span class="step-number">2</span><span>Ticket</span></li>
+                <li><span class="step-number">3</span><span>Summary</span></li>
             </ol>
        </header> 
        <main>
-            <section>
-                <p>YOUR JOURNEY</p>
+            <section class="page-heading">
+                <p class="urjourney">YOUR JOURNEY</p>
                 <h1>Where would you like to go?</h1>
-                <p>Find a train that fits your plans.</p>
+                <p class="lead">Find a train that fits your plans.</p>
             </section>
-            <form>
-                <div>
+            <form class="search-form">
+                <div class="field">
                     <label for="from">From</label>
                     <input id="from" value="Oulu">
                 </div>
-                <div>
+                <div class="field">
                     <label for="to">To</label>
                     <input id="to" value="Helsinki">
                 </div>
-                <div>
+                <div class="field">
                     <label for="date">Date</label>
                     <input id="date" value="Fri, 18 Dec 2026">
                 </div>
-                <div>
+                <div class="field">
                     <label for="passengers">Passengers</label>
                     <input id="passengers" value="1 adult">
                 </div>
-                <button>Search</button>
+                <button class="button">Search</button>
             </form>
-            <section>
-                <div>
+            <section class="result">
+                <div class="result-heading">
                     <h2>Available journeys</h2>
                     <p>Friday, 18 December 2026 · 1 adult</p>
                     <p>4 journeys</p>
                 </div>
-                <ul>
-                    <li>
-                        <div><p>08:03 → 13:45</p><p>Oulu → Helsinki</p></div>
-                        <div><p>5 h 42 min</p><p>Direct</p></div>
-                        <div><p>From</p><p>€34.90</p></div>
-                        <a href="details.html">Select</a>
+                <ul class="journey-list">
+                    <li class="journey">
+                        <div class="journey-times"><p>08:03 → 13:45</p><p>Oulu → Helsinki</p></div>
+                        <div class="journey-info"><p>5 h 42 min</p><p>Direct</p></div>
+                        <div class="journey-price"><p>From</p><p>€34.90</p></div>
+                        <a href="details.html" class="button-outline">Select</a>
                     </li>
-                    <li>
-                        <div><p>10:03 → 15:46</p><p>Oulu → Helsinki</p></div>
-                        <div><p>5 h 43 min</p><p>Direct</p></div>
-                        <div><p>From</p><p>€39.90</p></div>
-                        <a href="details.html">Select</a>
+                    <li class="journey">
+                        <div class="journey-times"><p>10:03 → 15:46</p><p>Oulu → Helsinki</p></div>
+                        <div class="journey-info"><p>5 h 43 min</p><p>Direct</p></div>
+                        <div class="journey-price"><p>From</p><p>€39.90</p></div>
+                        <a href="details.html" class="button-outline">Select</a>
                     </li>
-                    <li>
-                        <div><p>12:03 → 18:09</p><p>Oulu → Helsinki</p></div>
-                        <div><p>6 h 06 min</p><p>1 change</p></div>
-                        <div><p>From</p><p>€32.90</p></div>
-                        <a href="details.html">Select</a>
+                    <li class="journey">
+                        <div class="journey-times"><p>12:03 → 18:09</p><p>Oulu → Helsinki</p></div>
+                        <div class="journey-info"><p>6 h 06 min</p><p>1 change</p></div>
+                        <div class="journey-price"><p>From</p><p>€32.90</p></div>
+                        <a href="details.html" class="button-outline">Select</a>
                     </li>
-                    <li>
-                        <div><p>14:03 → 19:46</p><p>Oulu → Helsinki</p></div>
-                        <div><p>5 h 43 min</p><p>Direct</p></div>
-                        <div><p>From</p><p>€44.90</p></div>
-                        <a href="details.html">Select</a>
+                    <li class="journey">
+                        <div class="journey-times"><p>14:03 → 19:46</p><p>Oulu → Helsinki</p></div>
+                        <div class="journey-info"><p>5 h 43 min</p><p>Direct</p></div>
+                        <div class="journey-price"><p>From</p><p>€44.90</p></div>
+                        <a href="details.html" class="button-outline">Select</a>
                     </li>
                 </ul>
             </section>
