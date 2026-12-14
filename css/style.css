@@ -12,24 +12,143 @@ body {
     color: var(--text);
 }
 
-header, main, footer {
+header, footer {
     max-width: 1120px;
     margin: auto;
     display: flex;
-}
-
-header .logo, header .Help {
-    align-items: stretch;
+    align-items: center;
     justify-content: space-between;
 }
 
+header {
+    padding-bottom: 24px;
+    padding-top: 24px;
+}
+
+main, .steps {
+    max-width: 1120px;
+    margin: auto;
+}
+
 .logo-mark {
+    display: inline-flex;
     background-color: var(--green);
     color: var(--white);
-    border-radius: 50%;
+    border-radius: 8px;
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
 }
 
 .steps {
     display: grid;
-    border-bottom: 4px;
+    grid-template-columns: 1fr 1fr 1fr;
+    list-style: none;
+    padding: 0;
+    gap: 16px;
 }
+
+.steps li {
+    border-bottom: 4px solid var(--border);
+}
+
+.steps .current {
+    border-color: var(--green);
+}
+
+.logo {
+    display: flex;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--text);
+    align-items: center;
+    font-weight: bold;
+}
+
+.help {
+    color: var(--green);
+    text-decoration: none;
+}
+
+.urjourney {
+    font-size: 12px;
+    color: var(--green);
+    font-weight: bold;
+}
+
+.lead {
+    color: var(--grey);
+}
+
+.search-form {
+    display: flex;
+    align-items: end;
+    color: var(--text);
+    gap: 12px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    padding: 24px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.field input {
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.button {
+    background-color: var(--green);
+    color: var(--white);
+    border-radius: 8px;
+    border: none;
+    padding: 12px 20px;
+}
+
+.result-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.journey-list {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.journey {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+}
+
+.journey-times {
+    flex: 1;
+}
+
+.button-outline {
+    border: 1px solid var(--border);
+    color: var(--green);
+    border-radius: 8px;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+footer {
+    padding: 24px 0;
+    color: var(--grey);
+    font-size: 14px;
+}
+
