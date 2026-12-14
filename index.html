@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Railway</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+       <header>
+            <a href="index.html"><span>R</span><span>Rail Finland</span></a>
+            <a href="#">Help</a>
+            <ol class="steps">
+                <li class="current"><span>1</span><span>Search</span></li>
+                <li><span>2</span><span>Ticket</span></li>
+                <li><span>3</span><span>Summary</span></li>
+            </ol>
+       </header> 
+       <main>
+            <section>
+                <p>YOUR JOURNEY</p>
+                <h1>Where would you like to go?</h1>
+                <p>Find a train that fits your plans.</p>
+            </section>
+            <form>
+                <div>
+                    <label for="from">From</label>
+                    <input id="from" value="Oulu">
+                </div>
+                <div>
+                    <label for="to">To</label>
+                    <input id="to" value="Helsinki">
+                </div>
+                <div>
+                    <label for="date">Date</label>
+                    <input id="date" value="Fri, 18 Dec 2026">
+                </div>
+                <div>
+                    <label for="passengers">Passengers</label>
+                    <input id="passengers" value="1 adult">
+                </div>
+                <button>Search</button>
+            </form>
+            <section>
+                <div>
+                    <h2>Available journeys</h2>
+                    <p>Friday, 18 December 2026 · 1 adult</p>
+                    <p>4 journeys</p>
+                </div>
+                <ul>
+                    <li>
+                        <div><p>08:03 → 13:45</p><p>Oulu → Helsinki</p></div>
+                        <div><p>5 h 42 min</p><p>Direct</p></div>
+                        <div><p>From</p><p>€34.90</p></div>
+                        <a href="details.html">Select</a>
+                    </li>
+                    <li>
+                        <div><p>10:03 → 15:46</p><p>Oulu → Helsinki</p></div>
+                        <div><p>5 h 43 min</p><p>Direct</p></div>
+                        <div><p>From</p><p>€39.90</p></div>
+                        <a href="details.html">Select</a>
+                    </li>
+                    <li>
+                        <div><p>12:03 → 18:09</p><p>Oulu → Helsinki</p></div>
+                        <div><p>6 h 06 min</p><p>1 change</p></div>
+                        <div><p>From</p><p>€32.90</p></div>
+                        <a href="details.html">Select</a>
+                    </li>
+                    <li>
+                        <div><p>14:03 → 19:46</p><p>Oulu → Helsinki</p></div>
+                        <div><p>5 h 43 min</p><p>Direct</p></div>
+                        <div><p>From</p><p>€44.90</p></div>
+                        <a href="details.html">Select</a>
+                    </li>
+                </ul>
+            </section>
+        </main>
+        <footer>
+            <p>Rail Finland</p>
+            <p>Travel simply. Travel by train.</p>
+        </footer>
+    </body>
+</html>
