@@ -7,10 +7,15 @@
     --background: #e6f3ec;
 }
 
+label {
+    font-weight: 600;
+}
+
 body {
     margin: 0;
     font-family: Inter, sans-serif;
     color: var(--text);
+    padding: 0 32px;
 }
 
 header, footer {
@@ -48,6 +53,7 @@ main, .steps {
     list-style: none;
     padding: 0;
     gap: 16px;
+    margin-bottom: 60px;
 }
 
 .steps li {
@@ -78,6 +84,7 @@ main, .steps {
 .help {
     color: var(--green);
     text-decoration: none;
+    font-weight: 600;
 }
 
 .urjourney {
@@ -120,7 +127,8 @@ main, .steps {
     border: none;
     padding: 12px 20px;
     text-decoration: none;
-    font-family: inherit;
+    font: inherit;
+    font-weight: 600;
 }
 
 .result-heading {
@@ -146,6 +154,10 @@ main, .steps {
     padding: 20px 24px;
 }
 
+.journey p {
+    margin: 0;
+}
+
 .journey-times {
     flex: 1;
 }
@@ -157,6 +169,7 @@ main, .steps {
     padding: 12px 20px;
     text-decoration: none;
     display: inline-block;
+    font-weight: 600;
 }
 
 footer {
@@ -288,3 +301,4 @@ dd {
     align-items: center;
     justify-content: center;
 }
+
