@@ -111,6 +111,7 @@ main, .steps {
     display: flex;
     flex-direction: column;
     flex: 1;
+    min-width: 0;
 }
 
 .field input {
@@ -193,6 +194,15 @@ footer {
     grid-template-columns: 288px 1fr;
     gap: 24px;
     align-items: start;
+}
+
+.ticket-price {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.ticket p {
+    margin: 0;
 }
 
 .timeline {
