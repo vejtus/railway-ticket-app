@@ -173,6 +173,18 @@ main, .steps {
     font-weight: 600;
 }
 
+.button-outlines {
+    border: 1px solid var(--border);
+    color: var(--green);
+    background-color: #E6F3EC;
+    border-color: #087b5c;
+    border-radius: 8px;
+    padding: 12px 20px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: 600;
+}
+
 footer {
     padding: 24px 0;
     color: var(--grey);
