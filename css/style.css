@@ -62,7 +62,7 @@ main, .steps {
 }
 
 .steps .current .step-number, .steps .done .step-number {
-    background-color: var(--grey);
+    background-color: var(--green);
     color: var(--white);    
 }
 
