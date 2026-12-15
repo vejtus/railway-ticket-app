@@ -4,6 +4,7 @@
     --grey: #60736c;
     --border: #dce7e1;
     --white: #ffffff;
+    --background: #e6f3ec;
 }
 
 body {
@@ -51,10 +52,18 @@ main, .steps {
 
 .steps li {
     border-bottom: 4px solid var(--border);
+    display: flex;
+    gap: 12px;
+    align-items: center;
 }
 
 .steps .current, .steps .done {
     border-color: var(--green);
+}
+
+.steps .current .step-number, .steps .done .step-number {
+    background-color: var(--grey);
+    color: var(--white);    
 }
 
 .logo {
@@ -101,6 +110,7 @@ main, .steps {
     padding: 12px;
     border: 1px solid var(--border);
     border-radius: 8px;
+    font: inherit;
 }
 
 .button {
@@ -109,6 +119,8 @@ main, .steps {
     border-radius: 8px;
     border: none;
     padding: 12px 20px;
+    text-decoration: none;
+    font-family: inherit;
 }
 
 .result-heading {
@@ -144,6 +156,7 @@ main, .steps {
     border-radius: 8px;
     padding: 12px 20px;
     text-decoration: none;
+    display: inline-block;
 }
 
 footer {
@@ -159,6 +172,7 @@ footer {
     border: 1px solid var(--border);
     border-radius: 12px;
     padding: 24px;
+    margin-bottom: 12px;
 }
 
 .ticket-layout {
@@ -212,9 +226,65 @@ footer {
 dd {
     margin-left: 0;
 }
+.journey-summary dd, .contact dd, .price dd {
+    text-align: right;
+}
+
+.journey-summary dl, .contact dl, .price dl {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    row-gap: 12px;
+}
 
 .page-actions {
     display: flex;
     justify-content: space-between;
     margin-top: 32px;
+}
+
+.summary-layout {
+    display: grid;
+    grid-template-columns: 1fr 352px;
+    gap: 24px;
+    align-items: start;
+}
+
+.journey-summary, .contact, .price {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.journey-summary {
+    margin-bottom: 16px;
+}
+
+.journey-summary div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.badge {
+    color: var(--green);
+    background-color: var(--background);
+    border-radius: 13px;
+    padding: 4px 10px;
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.step-number {
+    display: inline-flex;
+    background-color: var(--border);
+    color: var(--grey);
+    border-radius: 8px;
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
 }
