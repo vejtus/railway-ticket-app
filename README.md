@@ -14,4 +14,3 @@ Final project for HTML and CSS Programming, Oamk.
 
 ## Tools
 - Design: Figma
-- Help: Used Claude to find bugs
